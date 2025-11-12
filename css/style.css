@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header, main{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+/* font */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+.quicksand-font {
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* navbar */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0px;
+}
+
+.nav-logo{
+    display: flex;
+    margin-right: 11px;
+    align-items: center;
+}
+.nav-logo h4{
+    font-size: 2rem;
+}
+
+.route ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.route ul li{
+    list-style-type: none;
+}
+
+.route ul li a{
+    text-decoration: none;
+    margin-right: 11px;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.btn-con{
+    padding: 10px 15px;
+    font-size: 1.2rem;
+    font-weight: SemiBold;
+    color: #ffff;
+    background-color: orange;
+    border-radius: 10px;
+    border: none;
+}
+.ham{
+    display: none;
+}
+.himesh{
+    border: 0.8px solid orange;
+    opacity: 0.4;
+    display: none;
+}
+
+/* banner */
+
+
+
+/* media query  small device*/
+/* nav */
+@media screen and (max-width: 576px) {
+    .navbar{
+        justify-content: space-evenly;
+    }
+    .route, .btn-con{
+        display: none;
+    }
+    .ham{
+        display: flex;
+    }
+    .himesh{
+        display: block;
+    }
+}
+
+
+
+@media screen and (min-width: 577px) and (max-width: 992px) {
+    /* navbar */
+    .navbar{
+        padding: 20px 20px;
+    }
+    .route ul li a{
+        margin-right: 14px;
+    }
+}
